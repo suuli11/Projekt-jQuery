@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* APP */
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    background: linear-gradient(
+            180deg,
+            #1f1f1f,
+            #101010
+    );
+
+    padding: 30px;
+    border-right: 1px solid #333;
+}
+
+.logo {
+    font-size: 28px;
+    margin-bottom: 50px;
+    color: #00ffb3;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu-btn {
+    background: #181818;
+    color: white;
+    border: 1px solid #333;
+    padding: 14px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.menu-btn:hover {
+    background: #00ffb3;
+    color: black;
+    transform: translateX(5px);
+}
+
+.sidebar-footer {
+    margin-top: 60px;
+    color: gray;
+}
+
+/* CONTENT */
+
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+/* TOP */
+
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.subtitle {
+    color: #999;
+}
+
+.stats-box {
+    background: linear-gradient(
+            135deg,
+            #00ffb3,
+            #00c3ff
+    );
+
+    color: black;
+    padding: 20px 35px;
+    border-radius: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* FORM */
+
+.music-form-box {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    padding: 30px;
+    border-radius: 25px;
+
+    margin-bottom: 40px;
+}
+
+.custom-input {
+    background: #1b1b1b;
+    border: 1px solid #333;
+    color: white;
+    padding: 14px;
+}
+
+.custom-input:focus {
+    border-color: #00ffb3;
+    box-shadow: none;
+    background: #1b1b1b;
+    color: white;
+}
+
+.add-btn {
+    background: linear-gradient(
+            135deg,
+            #00ffb3,
+            #00c3ff
+    );
+
+    border: none;
+    padding: 14px 30px;
+    border-radius: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    transform: scale(1.05);
+}
+
+/* TABLE */
+
+.table-box {
+    background: rgba(255,255,255,0.05);
+
+    padding: 25px;
+    border-radius: 25px;
+}
+
+/* FAVORITE */
+
+.favorite-row {
+    background: rgba(0,255,179,0.15) !important;
+}
+
+/* DARK MODE */
+
+.light-mode {
+    background: #f4f4f4;
+    color: black;
+}
+
+.light-mode .sidebar {
+    background: white;
+}
+
+.light-mode .music-form-box,
+.light-mode .table-box {
+    background: white;
+}
+
+.light-mode .custom-input {
+    background: #f2f2f2;
+    color: black;
+}
+
+.error {
+    color: #ff4d6d;
+    margin-top: 5px;
+}
